@@ -1,0 +1,30 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="انتشار العقارية - خدمات وحلول عقارية متكاملة في الخبر، المملكة العربية السعودية."><title>الرئيسية | انتشار العقارية</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+<a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+<a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+<a href="gallery.html" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
+<a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+</nav>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button">English</button><a class="header-cta" href="contact.html" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a></div>
+</div></header>
+
+<main><section class="home-hero"><div class="container hero-content"><span class="eyebrow" data-ar="شريككم في رحلتكم العقارية" data-en="Your partner in real estate">شريككم في رحلتكم العقارية</span><h1 data-ar="نحو فرص عقارية أوسع واستثمار أكثر ثقة" data-en="Toward broader real estate opportunities and more confident investment">نحو فرص عقارية أوسع واستثمار أكثر ثقة</h1><p data-ar="حلول عقارية متكاملة تقوم على الاحترافية والشفافية وفهم احتياجاتكم." data-en="Integrated real estate solutions built on professionalism, transparency and understanding your needs.">حلول عقارية متكاملة تقوم على الاحترافية والشفافية وفهم احتياجاتكم.</p><div class="hero-actions"><a class="btn btn-gold" href="services.html" data-ar="اكتشف خدماتنا" data-en="Explore our services">اكتشف خدماتنا</a><a class="btn btn-outline" href="contact.html" data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</a></div></div></section>
+<section class="home-services soft-bg"><div class="container"><div class="center-heading"><span class="eyebrow dark" data-ar="ماذا نقدم" data-en="What we offer">ماذا نقدم</span><h2 data-ar="خدماتنا العقارية" data-en="Our real estate services">خدماتنا العقارية</h2><p data-ar="خدمات متنوعة لتلبية احتياجاتكم العقارية بثقة واحترافية." data-en="A range of services to meet your real estate needs with confidence and professionalism.">خدمات متنوعة لتلبية احتياجاتكم العقارية بثقة واحترافية.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-icon">⌂</div><h3 data-ar="التسويق العقاري" data-en="Real Estate Marketing">التسويق العقاري</h3><p data-ar="تسويق احترافي يبرز قيمة العقار." data-en="Professional marketing that highlights property value.">تسويق احترافي يبرز قيمة العقار.</p></article>
+<article class="service-card"><div class="service-icon">↔</div><h3 data-ar="البيع والشراء" data-en="Buying & Selling">البيع والشراء</h3><p data-ar="مساندة في خطوات البيع والشراء." data-en="Guidance through buying and selling.">مساندة في خطوات البيع والشراء.</p></article>
+<article class="service-card"><div class="service-icon">⌑</div><h3 data-ar="الوساطة العقارية" data-en="Real Estate Brokerage">الوساطة العقارية</h3><p data-ar="ربط أطراف التعاملات والمساعدة في إتمام الصفقات." data-en="Connecting transaction parties and assisting with property deals.">ربط أطراف التعاملات والمساعدة في إتمام الصفقات.</p></article>
+</div><div class="center-action"><a href="services.html" data-ar="عرض جميع الخدمات" data-en="View all services">عرض جميع الخدمات</a></div></div></section></main>
+<footer class="site-footer"><div class="container footer-wrap">
+<a class="brand footer-brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<p data-ar="© انتشار العقارية. جميع الحقوق محفوظة." data-en="© Enteshar Real Estate. All rights reserved.">© انتشار العقارية. جميع الحقوق محفوظة.</p>
+</div></footer>
+<script>
+const toggle=document.getElementById('languageToggle');let english=false;
+toggle.addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.textContent=english?el.dataset.en:el.dataset.ar});toggle.textContent=english?'العربية':'English';});
+const current=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.main-nav a').forEach(a=>{if(a.getAttribute('href')===current)a.classList.add('active')});
+</script>
+</body></html>

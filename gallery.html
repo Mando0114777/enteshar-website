@@ -1,0 +1,29 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="انتشار العقارية - خدمات وحلول عقارية متكاملة في الخبر، المملكة العربية السعودية."><title>معرض الصور | انتشار العقارية</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+<a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+<a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+<a href="gallery.html" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
+<a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+</nav>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button">English</button><a class="header-cta" href="contact.html" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a></div>
+</div></header>
+
+<main><section class="page-hero"><div class="container"><span class="eyebrow" data-ar="لمحات عقارية" data-en="Real estate impressions">لمحات عقارية</span><h1 data-ar="معرض الصور" data-en="Gallery">معرض الصور</h1><p data-ar="مساحات وتصاميم تلهم الطموح وتعكس عالم العقار." data-en="Spaces and designs that inspire ambition and reflect the world of real estate.">مساحات وتصاميم تلهم الطموح وتعكس عالم العقار.</p></div></section>
+<section class="section-pad"><div class="container"><div class="gallery-grid">
+<figure class="gallery-item"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="تصميم فيلا عصرية" loading="lazy"><figcaption data-ar="تصاميم معمارية عصرية" data-en="Contemporary architecture">تصاميم معمارية عصرية</figcaption></figure>
+<figure class="gallery-item"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="تصميم داخلي أنيق" loading="lazy"><figcaption data-ar="تفاصيل داخلية أنيقة" data-en="Elegant interior details">تفاصيل داخلية أنيقة</figcaption></figure>
+<figure class="gallery-item"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" alt="مبنى حديث" loading="lazy"><figcaption data-ar="رؤية عمرانية حديثة" data-en="Modern urban vision">رؤية عمرانية حديثة</figcaption></figure>
+</div><p class="notice" data-ar="جميع الصور في هذا القسم لأغراض توضيحية فقط، وليست عقارات فعلية معروضة للبيع أو التأجير." data-en="All images are for illustrative purposes only and are not actual properties offered for sale or lease.">جميع الصور في هذا القسم لأغراض توضيحية فقط، وليست عقارات فعلية معروضة للبيع أو التأجير.</p></div></section></main>
+<footer class="site-footer"><div class="container footer-wrap">
+<a class="brand footer-brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<p data-ar="© انتشار العقارية. جميع الحقوق محفوظة." data-en="© Enteshar Real Estate. All rights reserved.">© انتشار العقارية. جميع الحقوق محفوظة.</p>
+</div></footer>
+<script>
+const toggle=document.getElementById('languageToggle');let english=false;
+toggle.addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.textContent=english?el.dataset.en:el.dataset.ar});toggle.textContent=english?'العربية':'English';});
+const current=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.main-nav a').forEach(a=>{if(a.getAttribute('href')===current)a.classList.add('active')});
+</script>
+</body></html>

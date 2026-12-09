@@ -1,0 +1,29 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="انتشار العقارية - خدمات وحلول عقارية متكاملة في الخبر، المملكة العربية السعودية."><title>تواصل معنا | انتشار العقارية</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+<a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+<a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+<a href="gallery.html" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
+<a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+</nav>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button">English</button><a class="header-cta" href="contact.html" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a></div>
+</div></header>
+
+<main><section class="page-hero"><div class="container"><span class="eyebrow" data-ar="نحن بالقرب منكم" data-en="We are here for you">نحن بالقرب منكم</span><h1 data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</h1><p data-ar="يسعدنا استقبال استفساراتكم وطلباتكم." data-en="We are pleased to receive your inquiries and requests.">يسعدنا استقبال استفساراتكم وطلباتكم.</p></div></section>
+<section class="section-pad"><div class="container contact-grid"><div><span class="eyebrow dark" data-ar="يسعدنا تواصلكم" data-en="We would love to hear from you">يسعدنا تواصلكم</span><h2 class="content-title" data-ar="دعونا نبدأ رحلتكم العقارية معًا" data-en="Let's begin your real estate journey together">دعونا نبدأ رحلتكم العقارية معًا</h2><p class="muted" data-ar="للاستفسارات وطلب الخدمات، تواصلوا معنا عبر قنوات الاتصال التالية." data-en="For inquiries and service requests, reach us through the following channels.">للاستفسارات وطلب الخدمات، تواصلوا معنا عبر قنوات الاتصال التالية.</p></div>
+<div class="contact-details"><div class="contact-row"><span class="contact-label" data-ar="الإدارة" data-en="Administration">الإدارة</span><a href="tel:+966560603888" dir="ltr">0560603888</a><a class="whatsapp-link" href="https://wa.me/966560603888" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="contact-row"><span class="contact-label" data-ar="المبيعات" data-en="Sales">المبيعات</span><a href="tel:+966564911297" dir="ltr">0564911297</a><a class="whatsapp-link" href="https://wa.me/966564911297" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="contact-row"><span class="contact-label" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span><a href="mailto:info@enteshaar.com">info@enteshaar.com</a></div>
+<div class="contact-row"><span class="contact-label" data-ar="الموقع" data-en="Location">الموقع</span><span data-ar="حي الخبر الشمالية – الساحل – مدينة الخبر – المملكة العربية السعودية" data-en="Al Khobar Al Shamalia – Al Sahel – Al Khobar, Saudi Arabia">حي الخبر الشمالية – الساحل – مدينة الخبر – المملكة العربية السعودية</span></div></div></div></section></main>
+<footer class="site-footer"><div class="container footer-wrap">
+<a class="brand footer-brand" href="index.html"><span class="brand-mark">ا</span><span><strong>انتشار العقارية</strong><small>ENTESHAR REAL ESTATE</small></span></a>
+<p data-ar="© انتشار العقارية. جميع الحقوق محفوظة." data-en="© Enteshar Real Estate. All rights reserved.">© انتشار العقارية. جميع الحقوق محفوظة.</p>
+</div></footer>
+<script>
+const toggle=document.getElementById('languageToggle');let english=false;
+toggle.addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.textContent=english?el.dataset.en:el.dataset.ar});toggle.textContent=english?'العربية':'English';});
+const current=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.main-nav a').forEach(a=>{if(a.getAttribute('href')===current)a.classList.add('active')});
+</script>
+</body></html>
